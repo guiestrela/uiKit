@@ -31,6 +31,7 @@ interface DivFlexType {
     borderRight?: string
     borderBottom?: string
     borderLeft?: string
+    
     // Tablet
     maxWidthTablet?: string
     widthTablet?: string
